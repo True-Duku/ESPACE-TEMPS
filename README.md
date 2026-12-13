@@ -3,11 +3,11 @@
   
    1 Pour voler, pourquoi ils se mettent a plat ventre alors que ce n'est pas l'aérodynamique qui les font voler
   
-   2 Comment pourrait on voler tout en respectant les loi de la physique et a quel domaine cela pourrait correspondre
+   2 Comment pourrait on voler tout en respectant les lois de la physique et a quel domaine cela pourrait correspondre
     en mettant de coté le fait d'agir par la pensée
   
 Ce qui m'a amené a me pencher sur la gravité et la relativité générale et la
-construction de tenseurs métrique en vu d'une recherche de solutions aux équations de la relativité générale
+construction de tenseurs métriques en vue d'une recherche de solutions aux équations de la relativité générale
 en utilisant la méthode de l'approximation des champs faibles
 
                                          METHODOLOGIE
